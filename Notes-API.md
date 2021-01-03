@@ -4,12 +4,13 @@ The NotesAPI allows users to create and manage notes for app content. Saved note
 
 # Usage
 The BuildFire SDK provides the ability to add, delete, and fetch notes.
- * `buildfire.notes.openDialog` Opens the notes screen where user can add notes.
+ * `buildfire.notes.openDialog` Opens the notes dialog where user can add notes.
  * `buildfire.notes.onSeekTo` A function that is called when navigating from notes to media content
- * `buildfire.notes.getByItemId` Checks if there is at least one note associated with itemId without opening notes screen. Also returns total number of notes.
+ * `buildfire.notes.getByItemId` Checks if there is at least one note associated with itemId without opening notes dialog. Also returns total number of notes.
 
-## Adding Notes
-`buildfire.notes.openDialog(options, callback)`
+## `buildfire.notes.openDialog(options, callback)`
+Used for opening up notes dialog. Once opened, user can add new note or edit / remove previous notes.
+
 ### Options
  * `itemId {String|Number}`: unique identifier
  * `title {String}`: title of the item the note will belong to, will be displayed on the notes page
@@ -26,7 +27,7 @@ Error will indicate if there was any error while notes dialog is opened, otherwi
  * `hasNotes {Boolean}`: indicates whether there is at least 1 note associated with itemId
  * `noteCount {Number}`: total number of notes associated with itemId
 
-### Example
+> Example adding note to a video
 ```javascript
 const options = {
  itemId: 'MY_VIDEO_ID',
@@ -64,7 +65,7 @@ buildfire.deeplink.getData(data => {
 ```
 
 ### Consuming the timeIndex
-If you have a video associated with an item, pass its current time to `openDialog` as timeIndex. If the item is later on opened through the notes screen, BuildFire will trigger an event used to seek to the specified time. 
+If you have a video associated with an item, pass its current time to `openDialog` as timeIndex. If the item is later on opened through the notes dialog, BuildFire will trigger an event used to seek to the specified time. 
 
 > An example of using `onSeekTo` with the YouTube API
 ```javascript
@@ -79,10 +80,8 @@ buildfire.notes.onSeekTo(function (data) {
 });
 ```
 
-## Check if there is at least 1 note on given itemId
-`buildfire.notes.getByItemId(options, callback)`
-
-Can be used to check if itemId has note without opening the notes dialog and returns total number of notes.
+## `buildfire.notes.getByItemId(options, callback)`
+Useful if you want to get total number of notes or simply check if any note exists on given itemId without pulling up the notes dialog.
 
 ### options 
  * `itemId {String|Number}`: unique identifier
