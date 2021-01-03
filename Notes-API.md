@@ -93,7 +93,7 @@ Useful if you want to get total number of notes or simply check if any note exis
 
 ```javascript
 const options = {
-  itemId: 'CHAPTER_ID',
+  itemId: 'MY_VIDEO_ID',
 };
 
 const callback = (err, data) => {
@@ -104,9 +104,9 @@ const callback = (err, data) => {
     const { hasNotes, noteCount, itemId } = data;
 
     if (hasNotes) {
-        console.log(`Chapter ${itemId} has ${noteCount} notes!`)
+        console.log(`Video with id ${itemId} has ${noteCount} notes!`)
     } else {
-        console.log(`Chapter ${itemId} does not have a single note yet!`)
+        console.log(`Video with id ${itemId} does not have a single note yet!`)
     }
 }
 
