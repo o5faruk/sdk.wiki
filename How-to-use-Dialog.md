@@ -184,4 +184,5 @@ buildfire.dialog.toast({
 })
 ```
 
-Additional Notes
+#### Additional Notes
+- If isMessageHTML is true, message content will be tested for cross site scripting and data will be sanitised. More info [here](https://www.npmjs.com/package/xss)
