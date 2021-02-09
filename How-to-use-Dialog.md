@@ -10,7 +10,7 @@ The alert method displays an alert popup with a specified message and an OK butt
     * `title`: string (optional), by default 'Alert'
     * `subtitle`: string (optional)
     * `message`: string
-    * `isMessageHTML`: boolean (optional), specifies whether message should be rendered as html instead of plaintext, by default false
+    * `isMessageHTML`: boolean (optional), specifies whether message should be rendered as html[*](https://github.com/o5faruk/sdk/wiki/How-to-use-Dialog#notes) instead of plaintext, by default false
     * `okButtonText`: string (optional), by default 'Ok'
   * `callback(err, data)`: callback function after the end user clicked on button. Data is always undefined since there is only one button that can be clicked. 
 
@@ -51,7 +51,7 @@ The confirm method displays a confirm dialog with a specified message, along wit
     * `title`: string (optional), by default 'Are you sure?'
     * `subtitle`: string (optional)
     * `message`: string
-    * `isMessageHTML`: boolean (optional), specifies whether message should be rendered as html instead of plaintext, by default false
+    * `isMessageHTML`: boolean (optional), specifies whether message should be rendered as html[*](https://github.com/o5faruk/sdk/wiki/How-to-use-Dialog#notes) instead of plaintext, by default false
     * `confirmButton`: object (optional)
         * `text`: string (optional), button text, by default the value is `Confirm`
         * `type`: string (optional), used to show the button style, by default the value is 'primary'. types available: `default`, `primary`, `success`, `info`, `warning`, `danger`
@@ -99,7 +99,7 @@ This function is the most advanced one and allows user full control over dialog.
     * `title`: string
     * `subtitle`: string (optional)
     * `message`: string
-    * `isMessageHTML`: boolean (optional), specifies whether message should be rendered as html instead of plaintext, by default false
+    * `isMessageHTML`: boolean (optional), specifies whether message should be rendered as html[*](https://github.com/o5faruk/sdk/wiki/How-to-use-Dialog#notes) instead of plaintext, by default false
     * `showCancelButton`: boolean (optional), specifies whether cancel button will be shown, by default false
     * `cancelButtonText`: string (optional), by default "Cancel"
     * `forceAction`: boolean (optional), if true user is forced to click one of the buttons to dismiss modal, by default false
@@ -184,5 +184,5 @@ buildfire.dialog.toast({
 })
 ```
 
-#### Additional Notes
-- If isMessageHTML is true, message content will be tested for cross site scripting and data will be sanitised. More info [here](https://www.npmjs.com/package/xss)
+#### Notes
+* If isMessageHTML is true, message content will be tested for cross site scripting and data will be sanitised. More info [here](https://www.npmjs.com/package/xss)
