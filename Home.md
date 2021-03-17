@@ -1,4 +1,4 @@
-![BuildFireJS](https://buildfire.com/wp-content/uploads/2016/06/BuildFire-JS-Top-Header.png``__****__****__``)
+![BuildFireJS](https://buildfire.com/wp-content/uploads/2016/06/BuildFire-JS-Top-Header.png`)
 
 ## What is BuildFireJS?
 `buildfire.js` is a framework that allows `javascript` developers to develop on and extent the __[BuildFire Mobile App Building Platform](http://buildfire.com)__. JS developers can develop "plugins" using the technology stack they already know.
