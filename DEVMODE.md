@@ -4,7 +4,7 @@ Rerouting a plugin source allows the developer to test real device features that
 
 ## Enabling Developer Mode:
 1. On Control Panel, open up "App Components" > "Side Menu"
-2. Swithc to "Language" tab
+2. Switch to "Language" tab
 3. Assign a language entry for "Dev Mode" to enable developer mode option on the device or clear it to disable it. Remember to publish your changes and for the app to get the updated content for it enable / disable developer mode.
 
 <img src="https://s3-us-west-2.amazonaws.com/imageserver.prod/32f6b63d-50d1-11e9-8fc5-06e43182e96c/devmodecp.png" width="600" />
@@ -36,8 +36,8 @@ Rerouting a plugin source allows the developer to test real device features that
 
 ## Feature Diagnostics:
 
-Feature diagnostics tool allows all app users to debug device native features, check which features are enabled and run tests for enabled features. It also allows users to chech which native plugins are installed and what's their version number. 
-Feature diagnostics tool will show up automatically when dev mode is enbled. You can find it in app settings right above the dev mode.
+Feature diagnostics tool allows all app users to debug device native features, check which features are enabled and run tests for enabled features. It also allows users to check which native plugins are installed and what's their version number. 
+Feature diagnostics tool will show up automatically when dev mode is enabled. You can find it in app settings right above the dev mode.
 
 <img src="https://s3-us-west-2.amazonaws.com/imageserver.prod/32f6b63d-50d1-11e9-8fc5-06e43182e96c/8b62e930-8dbe-11eb-bd90-1b9a806a7bfa.png" width="200" />
 
@@ -47,7 +47,7 @@ Feature diagnostics tool will show up automatically when dev mode is enbled. You
 
 <img src="https://s3-us-west-2.amazonaws.com/imageserver.prod/32f6b63d-50d1-11e9-8fc5-06e43182e96c/89eb7650-8dbc-11eb-b4f0-4969a79b669b.jpg" width="200" />
 
-- Some features have input fields you can use to change test behavior
+- Some features have input fields you can use to change test behaviour
 - Hit "RUN TEST" button
 - Bottom drawer will open up showing the test logs
 
